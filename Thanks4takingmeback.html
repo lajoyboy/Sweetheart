@@ -1,0 +1,875 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For SweetCheeksssss ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    color: white;
+    background: linear-gradient(135deg,#ffdde8,#ffc2d1,#ffe6eb);
+    overflow-x: hidden;
+    transition: background 2s ease;
+}
+
+body.midnight {
+    background: radial-gradient(ellipse at bottom,#25164d 0%,#100d2b 55%,#050713 100%);
+}
+
+button {
+    border: none;
+    border-radius: 30px;
+    padding: 13px 23px;
+    margin: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+}
+
+.card {
+    position: relative;
+    z-index: 2;
+    width: min(92%,510px);
+    margin: 100px auto 45px;
+    padding: 30px 24px;
+    text-align: center;
+    background: rgba(255,255,255,.83);
+    color: #8b2345;
+    border: 1px solid white;
+    border-radius: 28px;
+    box-shadow: 0 15px 50px rgba(160,35,75,.2);
+    backdrop-filter: blur(12px);
+}
+
+.midnight .card {
+    background: rgba(18,17,48,.88);
+    border: 1px solid rgba(255,255,255,.18);
+    color: #f7eaff;
+    box-shadow: 0 0 45px rgba(170,115,255,.2);
+}
+
+h1 {
+    font-size: 29px;
+    color: #c2185b;
+    margin-bottom: 16px;
+}
+
+.midnight h1 {
+    color: #f2c7ff;
+}
+
+h2 {
+    font-size: 23px;
+    margin: 18px 0;
+    color: #e7b4ff;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 13px 0;
+}
+
+.rose {
+    font-size: 75px;
+    display: inline-block;
+    animation: bloom 3s infinite ease-in-out;
+}
+
+.main-btn {
+    background: #e91e63;
+    color: white;
+    box-shadow: 0 5px 15px #f5a1bc;
+}
+
+.yes-btn {
+    background: #e91e63;
+    color: white;
+    font-size: 19px;
+}
+
+.no-btn {
+    background: #ffe0e9;
+    color: #ad2455;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.signature {
+    font-style: italic;
+    color: #e8a7ff;
+    margin-top: 25px;
+    font-size: 19px;
+}
+
+#musicBtn {
+    position: fixed;
+    z-index: 20;
+    top: 12px;
+    right: 12px;
+    background: #e91e63;
+    color: white;
+    font-size: 13px;
+}
+
+/* Spotify */
+
+.spotify {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 17px;
+    background: rgba(255,255,255,.12);
+}
+
+.spotify iframe {
+    border-radius: 12px;
+    display: block;
+}
+
+/* Stars */
+
+#stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    display: none;
+}
+
+.midnight #stars {
+    display: block;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: .2; transform: scale(.7); }
+    to { opacity: 1; transform: scale(1.5); }
+}
+
+/* Hearts */
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    z-index: 5;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) rotate(0); opacity: 0; }
+    15% { opacity: 1; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+/* Rose animation */
+
+.bouquet {
+    font-size: 80px;
+    margin: 20px 0;
+    animation: bouquet 3s infinite ease-in-out;
+    filter: drop-shadow(0 0 15px #ff8ac5);
+}
+
+@keyframes bouquet {
+    0%,100% { transform: scale(1) rotate(-4deg); }
+    50% { transform: scale(1.13) rotate(4deg); }
+}
+
+/* Page animation */
+
+.page {
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bloom {
+    0%,100% { transform: scale(1) rotate(-5deg); }
+    50% { transform: scale(1.15) rotate(5deg); }
+}
+
+/* Fireworks */
+
+.firework {
+    position: fixed;
+    z-index: 10;
+    pointer-events: none;
+    font-size: 25px;
+    animation: explode 2.5s ease-out forwards;
+}
+
+@keyframes explode {
+    0% { transform: scale(.2); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: scale(4) translateY(-100px); opacity: 0; }
+}
+
+/* Promises */
+
+.promise {
+    background: rgba(185,128,255,.12);
+    border: 1px solid rgba(220,175,255,.25);
+    border-radius: 15px;
+    padding: 14px;
+    margin: 12px 0;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.promise span {
+    margin-right: 8px;
+}
+
+/* Secret message */
+
+.secret-heart {
+    font-size: 65px;
+    cursor: pointer;
+    animation: bloom 2s infinite;
+    margin: 15px;
+}
+
+.counter {
+    padding: 17px;
+    border-radius: 18px;
+    background: rgba(177,125,255,.15);
+    border: 1px solid rgba(230,190,255,.3);
+    margin: 20px 0;
+}
+
+.counter strong {
+    display: block;
+    font-size: 25px;
+    color: #f2c7ff;
+    margin-top: 10px;
+}
+
+.footer {
+    font-size: 13px;
+    opacity: .7;
+    margin-top: 25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<button id="musicBtn" onclick="toggleMusic()">
+🎵 Play Song
+</button>
+
+<div class="card">
+
+
+<!-- SPOTIFY PLAYLIST -->
+<div class="spotify">
+    <p>🎶 Our Little Soundtrack ❤️</p>
+
+    <!-- Original Song -->
+    <iframe
+        src="https://open.spotify.com/embed/track/4HbeGjbt7u3pvwDk1vN7P0?utm_source=generator&theme=0"
+        width="100%"
+        height="152"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+    </iframe>
+
+    <!-- New Song 1 -->
+    <iframe
+        src="https://open.spotify.com/embed/track/58z3p4Jy4H4mNmUNlL0P4Z?utm_source=generator&theme=0"
+        width="100%"
+        height="152"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+    </iframe>
+
+    <!-- New Song 2 -->
+    <iframe
+        src="https://open.spotify.com/embed/track/37CoOXIsgF3NzbK1zHZetk?utm_source=generator&theme=0"
+        width="100%"
+        height="152"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+    </iframe>
+
+</div>
+
+
+<!-- FIRST SCREEN -->
+
+<div id="intro" class="page">
+    <div class="rose">🌹</div>
+
+    <h1>Hey, SweetCheeksssss ❤️</h1>
+
+    <p>
+        I made something little for you.
+        Nothing too crazy...
+        Just something from my heart.
+    </p>
+
+    <p>
+        So take a little moment
+        and let me tell you something. 🥹
+    </p>
+
+    <button class="main-btn" onclick="nextPage()">
+        Open my heart 💌
+    </button>
+</div>
+
+<!-- SECOND SCREEN -->
+
+<div id="message" class="hidden page">
+
+    <div class="rose">💗</div>
+
+    <h1>Something About You...</h1>
+
+    <p>
+        Somewhere between our conversations,
+        your smile, and the little moments
+        we've shared...
+    </p>
+
+    <p>
+        You've become someone I genuinely
+        look forward to talking to.
+    </p>
+
+    <p>
+        And honestly, I wouldn't mind
+        making a million more memories with you. ❤️
+    </p>
+
+    <button class="main-btn" onclick="askQuestion()">
+        There's one more thing... 🌹
+    </button>
+
+</div>
+
+<!-- QUESTION SCREEN -->
+
+<div id="question" class="hidden page">
+
+    <div class="rose">🌹</div>
+
+    <h1>SweetCheeksssss...</h1>
+
+    <p>
+        I don't want this to just be another
+        beautiful conversation.
+    </p>
+
+    <p>
+        I want to be someone you can laugh with,
+        share your little moments with,
+        and feel loved around.
+    </p>
+
+    <h1 style="font-size:27px;margin-top:20px;">
+        Will you be my girlfriend? ❤️
+    </h1>
+
+    <button class="yes-btn" onclick="sayYes()">
+        YES! ❤️
+    </button>
+
+    <button class="no-btn" onclick="sayNo()">
+        Let me think 🥺
+    </button>
+
+</div>
+
+<!-- ACCEPTANCE CELEBRATION -->
+
+<div id="celebration" class="hidden page">
+
+    <div class="bouquet">💐</div>
+
+    <h1>WAIT... SHE SAID YES?! 😭❤️</h1>
+
+    <h2>WELCOME TO OUR LITTLE UNIVERSE ✨</h2>
+
+    <p>
+        SweetCheeksssss, you just made
+        Tiger the happiest person alive.
+    </p>
+
+    <p>
+        If I could bottle up this exact moment,
+        I'd keep it forever.
+    </p>
+
+    <p>
+        Here's to us. Here's to something beautiful.
+        Here's to a brand new beginning. ❤️
+    </p>
+
+    <button class="main-btn" onclick="showPage('celebration','letter')">
+        There's a letter for you 💌
+    </button>
+
+</div>
+
+<!-- LOVE LETTER -->
+
+<div id="letter" class="hidden page">
+
+    <div class="rose">🌹</div>
+
+    <h1>My SweetCheeksssss,</h1>
+
+    <p>
+        I honestly don't know where to begin,
+        but I want you to know how much
+        this moment means to me.
+    </p>
+
+    <p>
+        Out of all the people in this world,
+        I'm grateful that our paths crossed
+        and that I got the opportunity
+        to know someone like you.
+    </p>
+
+    <p>
+        I don't promise that every day will be perfect.
+        I know life comes with its own challenges,
+        but I promise that I want to face those moments
+        with honesty, patience, and understanding.
+    </p>
+
+    <p>
+        I want to celebrate your wins,
+        listen when things get difficult,
+        laugh with you over the silliest things,
+        and make even the ordinary days feel special.
+    </p>
+
+    <p>
+        I want to learn the little things about you,
+        the things that make you smile,
+        the things that make you laugh,
+        and even the things you find difficult to explain.
+    </p>
+
+    <p>
+        Most importantly, I want you to always feel
+        appreciated, respected, and loved.
+    </p>
+
+    <p>
+        Thank you for choosing to give us a chance.
+        I genuinely cannot wait to see
+        what we build together.
+    </p>
+
+    <p style="font-size:19px;color:#edb5ff;">
+        You are special to me, SweetCheeksssss.
+        More than words can properly explain. ❤️
+    </p>
+
+    <div class="signature">
+        Forever grateful for this beginning,<br>
+        Your Tiger 🐯❤️
+    </div>
+
+    <button class="main-btn" onclick="showPage('letter','promises')">
+        Our little promises ✨
+    </button>
+
+</div>
+
+<!-- PROMISES -->
+
+<div id="promises" class="hidden page">
+
+    <h1>Five Little Promises ❤️</h1>
+
+    <p>
+        Not promises of perfection,
+        but promises of intention.
+    </p>
+
+    <div class="promise">
+        <span>🤍</span>
+        **Honesty:** I'll always try to be open
+        and truthful with you.
+    </div>
+
+    <div class="promise">
+        <span>🫂</span>
+        **Support:** I'll celebrate your victories
+        and stand beside you through difficult days.
+    </div>
+
+    <div class="promise">
+        <span>💬</span>
+        **Communication:** I'll listen, speak honestly,
+        and never take your feelings for granted.
+    </div>
+
+    <div class="promise">
+        <span>😂</span>
+        **Laughter:** I'll never stop finding
+        little reasons to make you smile.
+    </div>
+
+    <div class="promise">
+        <span>❤️</span>
+        **Effort:** I'll never stop trying
+        to make this something beautiful.
+    </div>
+
+    <button class="main-btn" onclick="showPage('promises','secret')">
+        One last little surprise... 💗
+    </button>
+
+</div>
+
+<!-- SECRET MESSAGE -->
+
+<div id="secret" class="hidden page">
+
+    <h1>A Little Secret... 🤫</h1>
+
+    <p>
+        I have one more thing I want you to discover.
+    </p>
+
+    <div class="secret-heart" onclick="revealSecret()">
+        💗
+    </div>
+
+    <p id="secretText" class="hidden">
+        If I had to choose again,
+        knowing everything I know now,
+        I'd still choose the chance
+        to get to know you all over again.
+
+        <br><br>
+
+        You're my favourite notification,
+        my favourite distraction,
+        and someone I hope to make
+        countless beautiful memories with.
+
+        <br><br>
+
+        I love the beginning of this story. ❤️
+    </p>
+
+    <p id="secretHint">
+        Tap the heart, SweetCheeksssss. 🥹
+    </p>
+
+    <button class="main-btn" onclick="showPage('secret','forever')">
+        See our beginning ✨
+    </button>
+
+</div>
+
+<!-- FINAL SCREEN -->
+
+<div id="forever" class="hidden page">
+
+    <div class="bouquet">🌹💐🌹</div>
+
+    <h1>Our Story Begins Here ❤️</h1>
+
+    <p>
+        No matter how many pages this website has,
+        this is only page one of our story.
+    </p>
+
+    <div class="counter">
+
+        <p>Our journey began...</p>
+
+        <strong id="timer">0 seconds</strong>
+
+        <p>
+            And counting. ❤️
+        </p>
+
+    </div>
+
+    <h2>SweetCheeksssss & Tiger</h2>
+
+    <p>
+        Two people. One new beginning.
+        Countless memories waiting to happen.
+    </p>
+
+    <div class="signature">
+        With all my heart,<br>
+        Your Tiger 🐯❤️
+    </div>
+
+    <p class="footer">
+        Made with love, just for you. 🌙
+    </p>
+
+    <button class="main-btn" onclick="showPage('forever','letter')">
+        Read your letter again 💌
+    </button>
+
+</div>
+
+<!-- THINKING SCREEN -->
+
+<div id="thinking" class="hidden page">
+
+    <div class="rose">💗</div>
+
+    <h1>Take Your Time, Beautiful.</h1>
+
+    <p>
+        No pressure at all.
+        Your feelings matter to me,
+        and I'll respect whatever you decide.
+    </p>
+
+    <p>
+        I just wanted you to know
+        how special you are. 🌹
+    </p>
+
+</div>
+
+</div>
+
+<script>
+
+// PAGE NAVIGATION
+
+function showPage(hide, show) {
+    document.getElementById(hide).classList.add("hidden");
+
+    const next = document.getElementById(show);
+    next.classList.remove("hidden");
+
+    next.classList.remove("page");
+    void next.offsetWidth;
+    next.classList.add("page");
+}
+
+function nextPage() {
+    showPage("intro","message");
+}
+
+function askQuestion() {
+    showPage("message","question");
+}
+
+function sayNo() {
+    showPage("question","thinking");
+}
+
+// ACCEPTANCE
+
+let acceptedAt = null;
+let timerInterval = null;
+
+function sayYes() {
+
+    // Save the moment she accepts
+    if (!acceptedAt) {
+        acceptedAt = Date.now();
+
+        try {
+            localStorage.setItem(
+                "tigerSweetCheeksAcceptedAt",
+                acceptedAt
+            );
+        } catch(e) {}
+    }
+
+    document.body.classList.add("midnight");
+
+    showPage("question","celebration");
+
+    startFireworks();
+    startTimer();
+
+    // More hearts!
+    for(let i=0;i<100;i++) {
+        setTimeout(createHeart,i*50);
+    }
+}
+
+// STARRY SKY
+
+const stars = document.getElementById("stars");
+
+for(let i=0;i<150;i++) {
+
+    const star = document.createElement("div");
+    star.className = "star";
+
+    star.style.left = Math.random()*100+"%";
+    star.style.top = Math.random()*100+"%";
+
+    const size = 1+Math.random()*3;
+
+    star.style.width = size+"px";
+    star.style.height = size+"px";
+
+    star.style.animationDelay = Math.random()*3+"s";
+    star.style.animationDuration = (1+Math.random()*3)+"s";
+
+    stars.appendChild(star);
+}
+
+// FLOATING HEARTS
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const choices = [
+        "❤️","💕","💗","💖","💘","💞","✨"
+    ];
+
+    heart.innerHTML =
+        choices[Math.floor(Math.random()*choices.length)];
+
+    heart.style.left = Math.random()*100+"vw";
+    heart.style.fontSize = (15+Math.random()*30)+"px";
+    heart.style.animationDuration = (4+Math.random()*5)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),9000);
+}
+
+setInterval(createHeart,400);
+
+// FIREWORKS
+
+function startFireworks() {
+
+    const effects = ["💖","✨","💗","🌟","❤️","💕"];
+
+    let count = 0;
+
+    const interval = setInterval(()=> {
+
+        const firework = document.createElement("div");
+
+        firework.className = "firework";
+
+        firework.innerHTML =
+            effects[Math.floor(Math.random()*effects.length)];
+
+        firework.style.left = Math.random()*90+"vw";
+        firework.style.top = Math.random()*70+"vh";
+
+        document.body.appendChild(firework);
+
+        setTimeout(()=>firework.remove(),2500);
+
+        count++;
+
+        if(count>70) clearInterval(interval);
+
+    },100);
+}
+
+// RELATIONSHIP COUNTER
+
+function startTimer() {
+
+    clearInterval(timerInterval);
+
+    function updateTimer() {
+
+        const elapsed = Math.max(
+            0,
+            Math.floor((Date.now()-acceptedAt)/1000)
+        );
+
+        const days = Math.floor(elapsed/86400);
+        const hours = Math.floor((elapsed%86400)/3600);
+        const minutes = Math.floor((elapsed%3600)/60);
+        const seconds = elapsed%60;
+
+        document.getElementById("timer").innerText =
+            `${days} days, ${hours} hours, ${minutes} minutes, ${seconds} seconds`;
+    }
+
+    updateTimer();
+
+    timerInterval = setInterval(updateTimer,1000);
+}
+
+// SECRET MESSAGE
+
+function revealSecret() {
+
+    document.getElementById("secretText").classList.remove("hidden");
+
+    document.getElementById("secretHint").innerText =
+        "I meant every single word. ❤️";
+
+    for(let i=0;i<15;i++) {
+        setTimeout(createHeart,i*150);
+    }
+}
+
+// SPOTIFY
+
+// The Spotify player has its own controls.
+// It cannot be controlled directly by this button.
+
+function toggleMusic() {
+
+    const button = document.getElementById("musicBtn");
+
+    button.innerText = "🎶 Play your song in Spotify";
+
+    window.open(
+        "https://open.spotify.com/track/4HbeGjbt7u3pvwDk1vN7P0",
+        "_blank"
+    );
+}
+
+</script>
+
+</body>
+</html>
